@@ -120,6 +120,35 @@ Current suite covers:
 - portfolio aggregation
 - all prompt builders
 
+## Web UI
+
+A Codex-first Next.js web app now lives in `web/`.
+
+### Web features
+- server-side generation via local `codex exec`
+- live `/api/health` route
+- live `/api/generate` route
+- ranked concepts with viability scores and revenue estimates
+- auto-built Verse / retention / metadata prompt kits per concept
+
+### Run the web app
+
+```bash
+cd web
+pnpm install
+pnpm dev
+```
+
+Production build:
+
+```bash
+cd web
+pnpm build
+pnpm start
+```
+
+The web app uses the existing local Codex auth/session on the machine. If `~/.codex/auth.json` exists, the UI should show Codex auth as ready.
+
 ## Notes
 
 - The deterministic parts are testable offline.
