@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fortnite-ai-map-pipeline"
+version = "0.1.0"
+description = "Pipeline for generating, scoring, and iterating Fortnite/UEFN map concepts with AI-assisted prompts."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Dan + Hermes"}]
+dependencies = []
+
+[project.optional-dependencies]
+ai = ["anthropic>=0.51.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+fortnite-ai-pipeline = "fortnite_ai_map_pipeline.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

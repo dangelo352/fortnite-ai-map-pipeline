@@ -1,0 +1,38 @@
+[
+  {
+    "map_name": "Storm Sprint",
+    "theme": "survival race",
+    "core_loop": "survive a hazard wave every 60 seconds",
+    "retention_hook": "players unlock evolving hazards and stay to beat friends",
+    "social_mechanic": "invite friends to survive longer together",
+    "progression_system": "wave unlocks and cosmetics",
+    "verse_complexity": "medium",
+    "asset_count_estimate": 120,
+    "target_session_minutes": 18,
+    "risk_factors": [
+      "weak onboarding",
+      "flat late game",
+      "poor replay tension"
+    ],
+    "monetization_potential": "high",
+    "estimated_monthly_players": 50000
+  },
+  {
+    "map_name": "Vault Tycoon",
+    "theme": "idle tycoon",
+    "core_loop": "collect resources, upgrade stations, unlock faster loops",
+    "retention_hook": "stacking upgrades and prestige keep players idling longer",
+    "social_mechanic": "friends compare base growth and invite each other",
+    "progression_system": "prestige tree with cosmetics and multipliers",
+    "verse_complexity": "low",
+    "asset_count_estimate": 95,
+    "target_session_minutes": 22,
+    "risk_factors": [
+      "slow first minute",
+      "boring midgame",
+      "weak social payoff"
+    ],
+    "monetization_potential": "high",
+    "estimated_monthly_players": 32000
+  }
+]
